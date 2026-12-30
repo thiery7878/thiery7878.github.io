@@ -59,3 +59,25 @@ body{background:#f8faff;color:var(--ink)}
 .button-primary:hover{background:linear-gradient(110deg,#1057a9,#2677d8)}
 @media(max-width:850px){.hero{gap:30px}.hero h1{font-size:clamp(40px,6vw,56px)}}
 @media(max-width:650px){.hero{padding-top:56px;padding-bottom:60px}.hero h1{font-size:42px;letter-spacing:-2.2px}.hero-visual{height:320px;border-radius:22px}.quick-facts{padding:22px 18px}.section{padding-top:82px;padding-bottom:82px}.project-art{height:195px}}
+
+
+/* Featured process-analysis case study */
+.case-study-section{background:#fff;padding-top:105px;padding-bottom:110px}
+.case-panel{padding:34px;background:linear-gradient(145deg,#f6f9fe,#fff 58%);border:1px solid #dfe9f6;border-radius:22px;box-shadow:0 20px 55px rgba(19,48,84,.06)}
+.case-top{display:flex;justify-content:space-between;gap:35px;align-items:flex-start;padding-bottom:30px;border-bottom:1px solid #e1eaf4}
+.case-kicker{display:inline-block;font-size:9px;letter-spacing:1.5px;font-weight:800;color:#3979c4;margin-bottom:12px}
+.case-top h3{font:800 clamp(23px,3vw,32px)/1.2 Manrope;color:#102544;letter-spacing:-1px;margin:0 0 12px}
+.case-top>div:first-child>p{max-width:720px;color:#65758a;font-size:13px;line-height:1.85;margin:0}
+.case-period{min-width:145px;padding:13px 15px;border:1px solid #dce8f7;border-radius:12px;background:#fff;display:flex;flex-direction:column;gap:3px}
+.case-period strong{font:800 12px Manrope;color:#1b568e}
+.case-period span{font-size:10px;color:#8997a8}
+.case-columns{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:30px 0}
+.case-columns>div{padding-right:18px;border-right:1px solid #e1eaf4}
+.case-columns>div:last-child{border-right:0;padding-right:0}
+.case-step{font-size:9px;letter-spacing:1px;color:#4381c0;font-weight:800}
+.case-columns h4{font:800 16px/1.35 Manrope;color:#183657;margin:12px 0 8px}
+.case-columns p{font-size:11px;line-height:1.85;color:#718096;margin:0}
+.case-footer{border-top:1px solid #e1eaf4;padding-top:20px}
+.case-footer .tags{margin:0 0 12px}
+.case-footer>p{font-size:10px;color:#8a98a9;margin:0}
+@media(max-width:700px){.case-panel{padding:24px 20px}.case-top{display:block}.case-period{margin-top:20px;display:inline-flex}.case-columns{grid-template-columns:1fr;gap:20px}.case-columns>div{border-right:0;border-bottom:1px solid #e1eaf4;padding:0 0 18px}.case-columns>div:last-child{border-bottom:0;padding-bottom:0}}
