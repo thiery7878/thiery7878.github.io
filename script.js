@@ -28,3 +28,21 @@ document.getElementById("langToggle").addEventListener("click",()=>{
  });
  document.getElementById("langToggle").textContent=currentLang==="de"?"EN":"DE";
 });
+
+const mobileMenuToggle=document.getElementById("mobileMenuToggle");
+const mobileNav=document.getElementById("mobileNav");
+function closeMobileNav(){
+  mobileNav.hidden=true;
+  mobileMenuToggle.setAttribute("aria-expanded","false");
+  mobileMenuToggle.setAttribute("aria-label",currentLang==="de"?"Menü öffnen":"Open menu");
+}
+mobileMenuToggle.addEventListener("click",()=>{
+  const isOpen=mobileMenuToggle.getAttribute("aria-expanded")==="true";
+  if(isOpen){closeMobileNav();return;}
+  mobileNav.hidden=false;
+  mobileMenuToggle.setAttribute("aria-expanded","true");
+  mobileMenuToggle.setAttribute("aria-label",currentLang==="de"?"Menü schließen":"Close menu");
+});
+mobileNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMobileNav));
+document.addEventListener("keydown",event=>{if(event.key==="Escape")closeMobileNav();});
+window.addEventListener("resize",()=>{if(window.innerWidth>650)closeMobileNav();});
